@@ -1,2 +1,4 @@
 # MeasureLessMapMore_Preprint
-Preprint: Measure Less, Map More: Using Machine Learning, Physiography, and Prior Depth Maps to Extrapolate In-Swath Snow Depth Measurements Across Mountain Drainage Basins
+
+This manuscript has been accepted for publication in _Geophysical Research Letters_ as of April 2026. 
+
